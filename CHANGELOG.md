@@ -3,6 +3,10 @@
 One short entry per release (a push the owner makes to the live branch).
 Newest first. Pre-launch work is tracked in design/ROADMAP.md, not here.
 
+## 2026-12-01 — resume refresh
+
+- resume.pdf: the current email-only build (2026-09-22).
+
 ## 2026-08-22 — first public release (deralik.github.io)
 
 - GRTCache section rebuilt for release: live hero (two 1-spp estimators
